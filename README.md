@@ -30,7 +30,7 @@ The system identifies objects in a 2m radius using a Raspberry Pi 5 camera and d
 
 ## 🧠 System Architecture (High Level)
 
-Camera → Object Detection → Material Detection → Position Calculation → Send commands to Arduino → Robotic Arm Motion
+Camera → Object Detection → Material Detection → Position Calculation → Send commands to Teensy 4.1 → Robotic Arm Motion
 
 
 

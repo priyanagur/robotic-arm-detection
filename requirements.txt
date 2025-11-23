@@ -1,0 +1,22 @@
+# Robotic Arm Detection System - Requirements
+# Raspberry Pi Compatible
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
+
+# Raspberry Pi Camera (use picamera2 for newer Raspberry Pi OS)
+picamera2>=0.3.12
+
+# Serial Communication
+pyserial>=3.5
+
+# Optional: Advanced Object Detection
+# Uncomment if you want to use YOLO or other advanced models
+# torch>=2.0.0
+# torchvision>=0.15.0
+# ultralytics>=8.0.0  # For YOLOv8
+
+# Utilities
+Pillow>=10.0.0
